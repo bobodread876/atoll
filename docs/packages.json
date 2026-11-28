@@ -127,7 +127,7 @@
       "id": "syncthing",
       "name": "Syncthing",
       "description": "Sync folders between devices",
-      "version": "2.1.7:0",
+      "version": "2.1.7:2",
       "categories": [
         "files-and-productivity"
       ],

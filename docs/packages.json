@@ -107,6 +107,21 @@
       "platforms": [
         "start9"
       ]
+    },
+    {
+      "id": "snipe-it",
+      "name": "Snipe-IT",
+      "description": "Track equipment and who has it.",
+      "version": "8.8.4:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/kdm7z3xa7bvz37jqvligmluysylckjrh5xquw5kyadypjfa2tsra.svg",
+      "site": "https://snipeitapp.com/",
+      "source": "https://github.com/bobodread876/snipe-it-startos",
+      "platforms": [
+        "start9"
+      ]
     }
   ]
 }

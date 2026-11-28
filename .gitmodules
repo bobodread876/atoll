@@ -34,3 +34,6 @@
 [submodule "packages/paseo-startos"]
 	path = packages/paseo-startos
 	url = https://github.com/bobodread876/paseo-startos.git
+[submodule "packages/snipe-it-startos"]
+	path = packages/snipe-it-startos
+	url = https://github.com/bobodread876/snipe-it-startos.git

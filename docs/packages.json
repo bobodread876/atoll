@@ -87,7 +87,7 @@
       "id": "maple-proxy",
       "name": "Maple Proxy",
       "description": "OpenAI-compatible proxy for Maple TEE infrastructure",
-      "version": "0.4.2:1",
+      "version": "0.5.1:0",
       "categories": [
         "ai"
       ],

@@ -28,3 +28,9 @@
 [submodule "packages/atoll-recovery-startos"]
 	path = packages/atoll-recovery-startos
 	url = https://github.com/islandbitcoin/atoll-recovery-startos.git
+[submodule "packages/nutcracker-startos"]
+	path = packages/nutcracker-startos
+	url = https://github.com/bobodread876/nutcracker-startos.git
+[submodule "packages/paseo-startos"]
+	path = packages/paseo-startos
+	url = https://github.com/bobodread876/paseo-startos.git

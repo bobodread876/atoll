@@ -2,7 +2,9 @@
 # See README.md for the "pact pattern".
 
 # Each StartOS package builder lives in packages/<app>-startos and has its own Makefile.
-PACKAGES := $(wildcard packages/*-startos)
+# An explicit PACKAGES override is supported for all targets. The publisher owns its bulk list.
+PACKAGES :=
+help build clean: PACKAGES := $(wildcard packages/*-startos)
 REGISTRY ?= https://start9.bobodread.com
 
 .PHONY: help init build publish publish-dry sync clean
@@ -11,7 +13,7 @@ help:
 	@echo "atoll — Island Bitcoin community stores:"
 	@echo "  make init         - clone/update all package submodules"
 	@echo "  make build        - build the .s9pk for every package in packages/"
-	@echo "  make publish      - build + publish every package to the registry ($(REGISTRY))"
+	@echo "  make publish      - build + publish the active StartOS packages to the registry ($(REGISTRY))"
 	@echo "  make publish-dry  - preview the publish steps without executing"
 	@echo "  make sync         - regenerate docs/packages.json from the live registry (then commit+push)"
 	@echo "  make clean        - remove built .s9pk artifacts"
@@ -19,7 +21,7 @@ help:
 	@echo "  Publishing must run on the registered-signer machine (on the registry's LAN)."
 	@echo "  See registry/publish.sh for env vars (REGISTRY, REGISTRY_HOSTNAME, ...)."
 	@echo ""
-	@echo "Discovered packages: $(PACKAGES)"
+	@echo "Local builders: $(PACKAGES)"
 
 init:
 	git submodule update --init --recursive

@@ -6,7 +6,7 @@ This directory holds config and scripts for **Island Bitcoin's self-hosted Start
   — https://github.com/Start9Labs/startos-registry-startos/
 - **Host**: running on **Zion**
 - **Public URL**: `https://start9.bobodread.com`
-- **Status**: ✅ live — all four packages (`pactd`, `kathreftestr`, `maple-proxy`, `phoenixd`) published and confirmed installable by remote users.
+- **Live packages**: [Atoll catalog](https://islandbitcoin.github.io/atoll/)
 
 ## How the Start9 "store" works
 
@@ -18,7 +18,9 @@ install every published app.
 
 `./registry/publish.sh [package-dir ...]` builds each package, uploads its `.s9pk`s to that
 app's GitHub Release, and indexes them into the registry. From the parent repo you can also run
-`make publish` (or `make publish-dry` to preview).
+`make publish` (or `make publish-dry` to preview). Both use the active package list
+in `registry/publish.sh`. Run `git submodule update --init --recursive` first.
+For a single package, pass its directory to the script or set `PACKAGES` on the Make command line.
 
 **Add a new package** (registers `RELEASE_OWNER/<name>-startos` as a submodule under `packages/`;
 the GitHub repo must already exist):
@@ -35,7 +37,7 @@ contexts in its `registry-hostname` list — which holds **LAN hostnames**, not 
 - `REGISTRY_HOSTNAME` must be one of those LAN names (default `embassy-5004a3db.local`); the
   `--registry-hostname` flag sets the signing context independently of the connection URL.
 - The connection still goes over `REGISTRY` (`https://start9.bobodread.com`).
-- `gh` must be logged in with push access to `RELEASE_OWNER` (default `islandbitcoin`).
+- `gh` must have push access to each target release repository.
 - The `.s9pk` passed to `package add` must be byte-identical to the file at `--url`, so the script
   builds once and then uploads+indexes those same files (avoids "merkle root mismatch").
 
@@ -48,7 +50,7 @@ public `start9.bobodread.com`.
 |-----|---------|---------|
 | `REGISTRY` | `https://start9.bobodread.com` | registry connection URL |
 | `REGISTRY_HOSTNAME` | `embassy-5004a3db.local` | signing context (must be in `registry-hostname`) |
-| `RELEASE_OWNER` | `islandbitcoin` | GitHub owner that hosts the release assets |
+| `RELEASE_OWNER` | Listed owner for bulk releases, `islandbitcoin` for explicit directories | Override the GitHub owner that hosts release assets |
 | `SKIP_BUILD` | _(unset)_ | reuse existing `.s9pk`s instead of `make` |
 | `FORCE` | _(unset)_ | re-publish a version already in the registry (remove + re-add) |
 | `DRY_RUN` | _(unset)_ | print every command without executing |

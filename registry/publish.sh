@@ -92,7 +92,7 @@ done
 # Explicit directories support one-off releases. Bulk releases use only these builders.
 bulk_repos=(
   islandbitcoin/atoll-recovery-startos
-  islandbitcoin/kathreftestr-startos
+  bobodread876/kathreftestr-startos
   islandbitcoin/lightning-server-startos
   bobodread876/nutcracker-startos
   bobodread876/paseo-startos
@@ -184,6 +184,12 @@ sys.exit(0 if [m["id"],m["version"],m["gitHash"]]==sys.argv[1:] else 1)
     origin_url="$(git -C "$dir" remote get-url origin 2>/dev/null || true)"
     if [ -n "$origin_url" ]; then repo_name="$(basename "${origin_url%.git}")"; else repo_name="$(basename "$dir")"; fi
     repo="islandbitcoin/$repo_name"
+    for registered_repo in "${bulk_repos[@]}"; do
+      if [ "${registered_repo##*/}" = "$repo_name" ]; then
+        repo="$registered_repo"
+        break
+      fi
+    done
   fi
   repo="${RELEASE_OWNER:-${repo%/*}}/${repo##*/}"
   [ -n "$notes" ] || notes="$id $version"

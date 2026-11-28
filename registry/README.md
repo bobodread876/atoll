@@ -50,7 +50,7 @@ public `start9.bobodread.com`.
 |-----|---------|---------|
 | `REGISTRY` | `https://start9.bobodread.com` | registry connection URL |
 | `REGISTRY_HOSTNAME` | `embassy-5004a3db.local` | signing context (must be in `registry-hostname`) |
-| `RELEASE_OWNER` | Listed owner for bulk releases, `islandbitcoin` for explicit directories | Override the GitHub owner that hosts release assets |
+| `RELEASE_OWNER` | Listed owner for registered packages, `islandbitcoin` for other directories | Override the GitHub owner that hosts release assets |
 | `SKIP_BUILD` | _(unset)_ | reuse existing `.s9pk`s instead of `make` |
 | `FORCE` | _(unset)_ | re-publish a version already in the registry (remove + re-add) |
 | `DRY_RUN` | _(unset)_ | print every command without executing |

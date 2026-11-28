@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Transform `start-cli registry package index` (stdin JSON) into docs/packages.json.
 
-Usage: start-cli ... registry package index | UMBREL_IDS="id1 id2" index-to-packages.py <out.json>
+Usage: start-cli ... registry package index | index-to-packages.py <out.json> <registry-url> <umbrel-store>
 """
-import json, os, re, sys
+import json, re, sys
+from pathlib import Path
+from urllib.parse import urljoin
+
+import yaml
 
 def version_key(value):
     """StartOS numeric version, SemVer prerelease, then package revision."""
@@ -24,7 +28,16 @@ if i < 0:
 d = json.loads(raw[i:])
 
 cat_names = {k: (v.get("name") or k) for k, v in d.get("categories", {}).items()}
-umbrel = set(os.environ.get("UMBREL_IDS", "").split())
+registry_url = sys.argv[2].rstrip("/") + "/"
+store = Path(sys.argv[3])
+if not (store / "umbrel-app-store.yml").is_file():
+    sys.exit("Initialize the Umbrel store with git submodule update --init -- umbrel/atoll-store")
+umbrel = {}
+for path in sorted(store.glob("atoll-*/umbrel-app.yml")):
+    app = yaml.safe_load(path.read_text())
+    if app["id"] != path.parent.name:
+        sys.exit(f"Umbrel app ID does not match its directory: {path}")
+    umbrel[app["id"][len("atoll-"):]] = app
 
 pkgs = []
 for pid, p in d.get("packages", {}).items():
@@ -40,10 +53,25 @@ for pid, p in d.get("packages", {}).items():
         "description": short.get("en_US", ""),
         "version": ver,
         "categories": p.get("categories", []),
-        "icon": v.get("icon"),
+        "icon": urljoin(registry_url + "icons/", v["icon"]) if v.get("icon") else None,
         "site": v.get("marketingUrl"),                            # landing page (null -> page falls back to README)
         "source": v.get("packageRepo") or v.get("upstreamRepo"),  # repo / README
         "platforms": ["start9"] + (["umbrel"] if pid in umbrel else []),
+    })
+
+startos_ids = {package["id"] for package in pkgs}
+for pid in sorted(umbrel.keys() - startos_ids):
+    app = umbrel[pid]
+    pkgs.append({
+        "id": pid,
+        "name": app["name"],
+        "description": app["tagline"],
+        "version": str(app["version"]),
+        "categories": [app["category"]] if app.get("category") else [],
+        "icon": app.get("icon"),
+        "site": app.get("website"),
+        "source": app.get("repo"),
+        "platforms": ["umbrel"],
     })
 
 pkgs.sort(key=lambda x: x["name"].lower())

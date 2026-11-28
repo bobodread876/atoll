@@ -39,7 +39,7 @@
       "id": "kathreftestr",
       "name": "Kathreftestr",
       "description": "Mirror a livestream to Nostr (NIP-53), with Lightning zaps",
-      "version": "0.1.2:1",
+      "version": "0.1.2:2",
       "categories": [
         "media"
       ],

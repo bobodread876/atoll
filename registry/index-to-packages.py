@@ -47,6 +47,10 @@ for pid, p in d.get("packages", {}).items():
     ver = max(versions, key=version_key)
     v = versions[ver]
     short = (v.get("description", {}) or {}).get("short", {}) or {}
+    source = v.get("packageRepo") or v.get("upstreamRepo")
+    # Previously signed releases retain the repository URL recorded in their manifest.
+    if source == "https://github.com/islandbitcoin/kathreftestr-startos":
+        source = "https://github.com/bobodread876/kathreftestr-startos"
     pkgs.append({
         "id": pid,
         "name": v.get("title", pid),
@@ -55,7 +59,7 @@ for pid, p in d.get("packages", {}).items():
         "categories": p.get("categories", []),
         "icon": urljoin(registry_url + "icons/", v["icon"]) if v.get("icon") else None,
         "site": v.get("marketingUrl"),                            # landing page (null -> page falls back to README)
-        "source": v.get("packageRepo") or v.get("upstreamRepo"),  # repo / README
+        "source": source,
         "platforms": ["start9"] + (["umbrel"] if pid in umbrel else []),
     })
 

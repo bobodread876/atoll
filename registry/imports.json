@@ -112,5 +112,24 @@
         "rootMaxsize": 504
       }
     }
+  },
+  {
+    "package": "maple-proxy",
+    "version": "0.5.1:0",
+    "testedFrom": "0.4.2:1",
+    "registry": "https://community-registry.start9.com",
+    "commit": "a33a3c7d1b1d3a8e94dab12cba832cede1fe237a",
+    "archives": {
+      "aarch64": {
+        "type": "merkle-archive",
+        "rootSighash": "8AhKQxPOdEl5MYz3IcBb1DE0snwdDaek6cGL7v502V4",
+        "rootMaxsize": 504
+      },
+      "x86_64": {
+        "type": "merkle-archive",
+        "rootSighash": "DIgRgrLq2ESSpTFdJ3D5Rjvmkae0KKoj7e1DoBEvqxE",
+        "rootMaxsize": 504
+      }
+    }
   }
 ]

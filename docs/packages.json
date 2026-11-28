@@ -122,6 +122,21 @@
       "platforms": [
         "start9"
       ]
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "description": "Sync folders between devices",
+      "version": "2.1.7:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/cdmjbl2ygk4e66zhohpniksmrmzxhhit2yt63cs763m7y7pq33xa.svg",
+      "site": "https://syncthing.net/",
+      "source": "https://github.com/bobodread876/syncthing-startos",
+      "platforms": [
+        "start9"
+      ]
     }
   ]
 }

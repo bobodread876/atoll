@@ -67,14 +67,15 @@ The landing page (`docs/index.html`) renders its app grid from **`docs/packages.
 `marketingUrl`). Don't hand-edit `packages.json`.
 
 ```bash
+git submodule update --init -- umbrel/atoll-store
+# The catalog generator uses Python 3 with PyYAML.
 make sync          # regenerate docs/packages.json from the registry (alias: registry/sync-marketplace.sh)
 git add docs/packages.json && git commit -m "sync marketplace" && git push   # publish to GitHub Pages
 ```
 
 Run `make sync` after publishing a new package/version (it has the same LAN-machine + registered-key
-requirements as publishing). Per-card data comes from the registry; a package's **Website** link is
-its `marketingUrl` (set it in the package's `startos/manifest/index.ts`), and **Start9/Umbrel**
-badges are derived from the registry + the presence of an `umbrel/atoll-store/atoll-<id>` folder.
+requirements as publishing). StartOS cards use live registry metadata. Umbrel-only cards use the pinned store’s
+`umbrel-app.yml`, including its version. Apps in both stores display both platform badges.
 
 ## Shell helpers (`ibreg` / `CAT`)
 

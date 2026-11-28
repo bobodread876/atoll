@@ -13,7 +13,7 @@
       "description": "Verified independent copies of encrypted Cashu ops backups",
       "version": "0.1.0-beta.7:2",
       "categories": [],
-      "icon": "blake3/dzk2ks4p5abvqqmz7heligyiiym576lsuqm4wk4mztjke4mncy2q.png",
+      "icon": "https://start9.bobodread.com/icons/blake3/dzk2ks4p5abvqqmz7heligyiiym576lsuqm4wk4mztjke4mncy2q.png",
       "site": "https://getflash.io/",
       "source": "https://github.com/islandbitcoin/atoll-recovery-startos",
       "platforms": [
@@ -23,32 +23,16 @@
     {
       "id": "beszel",
       "name": "Beszel",
-      "description": "Lightweight monitoring hub for your servers, with metric history and alerts.",
-      "version": "0.21.2:2",
+      "description": "Lightweight server monitoring with alerts and historical metrics",
+      "version": "0.18.7",
       "categories": [
-        "files-and-productivity"
+        "networking"
       ],
-      "icon": "blake3/xs67gvmab3cuisyiluak7v376awalqbnkvxynrc3bxeaaw3g42eq.svg",
-      "site": "https://beszel.dev/",
-      "source": "https://github.com/Start9-Community/beszel-startos",
+      "icon": "https://raw.githubusercontent.com/islandbitcoin/atoll-store/main/atoll-beszel/icon.svg",
+      "site": "https://beszel.dev",
+      "source": "https://github.com/henrygd/beszel",
       "platforms": [
-        "start9",
         "umbrel"
-      ]
-    },
-    {
-      "id": "forgejo",
-      "name": "Forgejo",
-      "description": "A painless self-hosted Git service",
-      "version": "17.0.2:0",
-      "categories": [
-        "files-and-productivity"
-      ],
-      "icon": "blake3/26xrnab7bc2ma7jl6psswhe7qxirbm4cse7xj436mwhq7dft4mea.svg",
-      "site": "https://forgejo.org/",
-      "source": "https://github.com/Start9Labs/forgejo-startos",
-      "platforms": [
-        "start9"
       ]
     },
     {
@@ -59,7 +43,7 @@
       "categories": [
         "media"
       ],
-      "icon": "blake3/u3jt6zrq56xi7dde54ig3iqj3uawc7u7bpebxehzojsdmel6u53a.svg",
+      "icon": "https://start9.bobodread.com/icons/blake3/u3jt6zrq56xi7dde54ig3iqj3uawc7u7bpebxehzojsdmel6u53a.svg",
       "site": "https://bobodread876.github.io/kathreftestr/",
       "source": "https://github.com/islandbitcoin/kathreftestr-startos",
       "platforms": [
@@ -75,7 +59,7 @@
       "categories": [
         "lighting"
       ],
-      "icon": "blake3/6twcv64ivojbvip6zrbkirj3qhhtwtntomk67puodt5ozun3vk4q.svg",
+      "icon": "https://start9.bobodread.com/icons/blake3/6twcv64ivojbvip6zrbkirj3qhhtwtntomk67puodt5ozun3vk4q.svg",
       "site": "https://github.com/dplusplus1024/lightning-server",
       "source": "https://github.com/islandbitcoin/lightning-server-startos",
       "platforms": [
@@ -84,42 +68,12 @@
       ]
     },
     {
-      "id": "maple-proxy",
-      "name": "Maple Proxy",
-      "description": "OpenAI-compatible proxy for Maple TEE infrastructure",
-      "version": "0.5.1:0",
-      "categories": [
-        "ai"
-      ],
-      "icon": "blake3/kofbdfiinghvbxzvbf37gbigfucm7oihrtwsurnpeslt5czdbq2a.png",
-      "site": "https://trymaple.ai/",
-      "source": "https://github.com/Start9-Community/maple-proxy-startos",
-      "platforms": [
-        "start9"
-      ]
-    },
-    {
-      "id": "memos",
-      "name": "Memos",
-      "description": "Self-hosted, lightweight note-taking service. Markdown-native, SQLite-backed, and fully yours.",
-      "version": "26.11.2:0",
-      "categories": [
-        "files-and-productivity"
-      ],
-      "icon": "blake3/ywzxfe364gg64semvbpric7k7jy4tk5my5x3tlxg7jhugnuyuqza.png",
-      "site": "https://usememos.com/",
-      "source": "https://github.com/Start9Labs/memos-startos",
-      "platforms": [
-        "start9"
-      ]
-    },
-    {
       "id": "nutcracker",
       "name": "Nutcracker",
       "description": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
-      "version": "0.22.1:6",
+      "version": "0.22.1:7",
       "categories": [],
-      "icon": "blake3/nr3nvnhukuli6ld5yjs2hlfbmblk6ypzxvn26uvyn3ijeq4vj7cq.png",
+      "icon": "https://start9.bobodread.com/icons/blake3/nr3nvnhukuli6ld5yjs2hlfbmblk6ypzxvn26uvyn3ijeq4vj7cq.png",
       "site": "https://cashu.space/",
       "source": "https://github.com/bobodread876/nutcracker-startos",
       "platforms": [
@@ -130,16 +84,14 @@
       "id": "pactd",
       "name": "Pact",
       "description": "Sovereign agent relationship bonds over Nostr & Lightning",
-      "version": "0.20.3:0",
+      "version": "0.18.0",
       "categories": [
-        "ai",
         "networking"
       ],
-      "icon": "blake3/hjnpfnzgrcz2bux4mdpiubtbad37y23o3sl5ohh5uwguppxgjokq.svg",
-      "site": "https://pactprotocol.dev/",
-      "source": "https://github.com/Start9-Community/pact-startos",
+      "icon": "https://raw.githubusercontent.com/islandbitcoin/atoll-store/main/atoll-pactd/icon.svg",
+      "site": "https://github.com/bobodread876/pact",
+      "source": "https://github.com/bobodread876/pact",
       "platforms": [
-        "start9",
         "umbrel"
       ]
     },
@@ -149,22 +101,9 @@
       "description": "Run coding agents on your server, from anywhere",
       "version": "0.17.5:0",
       "categories": [],
-      "icon": "blake3/35tzwspmkrf7z4drptqup2vvp4aybdr54eaetepnoflwxy5gqp3a.svg",
+      "icon": "https://start9.bobodread.com/icons/blake3/35tzwspmkrf7z4drptqup2vvp4aybdr54eaetepnoflwxy5gqp3a.svg",
       "site": "https://paseo.sh/",
       "source": "https://github.com/bobodread876/paseo-startos",
-      "platforms": [
-        "start9"
-      ]
-    },
-    {
-      "id": "phoenixd",
-      "name": "phoenixd",
-      "description": "Lightning backend for Phoenix Wallet",
-      "version": "0.9.2:4",
-      "categories": [],
-      "icon": "blake3/tubcpx4o4egou5a5xok32pfm3tydcqksqlwjnut3v62imi64ygoa.svg",
-      "site": "https://phoenix.acinq.co/server/",
-      "source": "https://github.com/Start9-Community/phoenixd-startos",
       "platforms": [
         "start9"
       ]

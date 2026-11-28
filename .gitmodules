@@ -37,3 +37,6 @@
 [submodule "packages/snipe-it-startos"]
 	path = packages/snipe-it-startos
 	url = https://github.com/bobodread876/snipe-it-startos.git
+[submodule "packages/syncthing-startos"]
+	path = packages/syncthing-startos
+	url = https://github.com/bobodread876/syncthing-startos.git

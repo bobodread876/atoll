@@ -14,13 +14,13 @@
 # `gh` must be logged in with push access to the release owner (RELEASE_OWNER).
 #
 # Usage:
-#   ./registry/publish.sh [package-dir ...]              # publish: default packages/*-startos
+#   ./registry/publish.sh [package-dir ...]              # publish the active packages by default
 #   ./registry/publish.sh add-package <name> [--push]    # register a new <name>-startos submodule
 #
 # Env (defaults):
 #   REGISTRY=https://start9.bobodread.com         registry connection URL
 #   REGISTRY_HOSTNAME=embassy-5004a3db.local      signing context (must be in registry-hostname)
-#   RELEASE_OWNER=islandbitcoin                   GitHub owner (fallback if a dir has no git remote)
+#   RELEASE_OWNER=                                override the GitHub owner for release assets
 #   SKIP_BUILD=                                    set to skip `make` and use existing s9pks
 #   FORCE=                                         re-publish a version already in the registry (remove + re-add)
 #   DRY_RUN=                                       set to print commands without executing
@@ -37,7 +37,7 @@ set -euo pipefail
 
 REGISTRY="${REGISTRY:-https://start9.bobodread.com}"
 REGISTRY_HOSTNAME="${REGISTRY_HOSTNAME:-embassy-5004a3db.local}"
-RELEASE_OWNER="${RELEASE_OWNER:-islandbitcoin}"
+RELEASE_OWNER="${RELEASE_OWNER:-}"
 SKIP_BUILD="${SKIP_BUILD:-}"
 FORCE="${FORCE:-}"           # set to re-publish a version that's already in the registry
 DRY_RUN="${DRY_RUN:-}"
@@ -72,7 +72,7 @@ if [ "${1:-}" = "add-package" ]; then
   [ -n "$name" ] || die "add-package: give a name, e.g. 'add-package maple-proxy' (or --package-name maple-proxy)"
   command -v git >/dev/null 2>&1 || die "missing required tool: git"
   name="${name%-startos}"                      # accept 'maple-proxy' or 'maple-proxy-startos'
-  repo="$RELEASE_OWNER/${name}-startos"
+  repo="${RELEASE_OWNER:-islandbitcoin}/${name}-startos"
   path="packages/${name}-startos"
   [ -e "$REPO_ROOT/$path" ] && die "$path already exists"
   log "add-package: https://github.com/${repo}.git -> $path"
@@ -89,13 +89,24 @@ for t in start-cli gh make python3 git; do
 done
 [ -n "$DRY_RUN" ] || gh auth status >/dev/null 2>&1 || die "gh is not authenticated (run: gh auth login)"
 
-# package dirs: args, or default to packages/*-startos under the repo root
+# Explicit directories support one-off releases. Bulk releases use only these builders.
+bulk_repos=(
+  islandbitcoin/atoll-recovery-startos
+  islandbitcoin/kathreftestr-startos
+  islandbitcoin/lightning-server-startos
+  bobodread876/nutcracker-startos
+  bobodread876/paseo-startos
+)
 if [ "$#" -gt 0 ]; then
   PKG_DIRS=("$@")
 else
-  PKG_DIRS=("$REPO_ROOT"/packages/*-startos)
+  PKG_DIRS=()
+  for repo in "${bulk_repos[@]}"; do
+    dir="$REPO_ROOT/packages/${repo##*/}"
+    [ -f "$dir/Makefile" ] || die "missing builder $dir — run git submodule update --init --recursive"
+    PKG_DIRS+=("$dir")
+  done
 fi
-[ "${#PKG_DIRS[@]}" -gt 0 ] || die "no package dirs (pass dirs, or populate packages/*-startos)"
 
 log "registry: $REGISTRY  |  signing context: $REGISTRY_HOSTNAME${DRY_RUN:+  (DRY RUN)}"
 
@@ -115,7 +126,8 @@ raw=sys.stdin.read(); i=raw.find("{"); sys.exit(1) if i<0 else json.JSONDecoder(
   warn "could not read the registry index — already-published versions will NOT be auto-skipped this run (use FORCE=1 to re-publish existing versions, or check connectivity/auth)"
 fi
 
-for dir in "${PKG_DIRS[@]}"; do
+for i in "${!PKG_DIRS[@]}"; do
+  dir="${PKG_DIRS[$i]}"
   [ -d "$dir" ] || { warn "skipping $dir (not a directory)"; continue; }
   dir="$(cd "$dir" && pwd)"
   log "package: $dir"
@@ -164,11 +176,16 @@ m=json.load(sys.stdin)
 sys.exit(0 if [m["id"],m["version"],m["gitHash"]]==sys.argv[1:] else 1)
 ' "$id" "$version" "$commit" || die "$archive does not match $id $version at $commit"
   done
-  # release repo: NAME from the dir's git remote (handles path != repo name, e.g.
-  # packages/phoenix-startos -> phoenixd-startos), OWNER forced to RELEASE_OWNER.
-  origin_url="$(git -C "$dir" remote get-url origin 2>/dev/null || true)"
-  if [ -n "$origin_url" ]; then repo_name="$(basename "${origin_url%.git}")"; else repo_name="$(basename "$dir")"; fi
-  repo="$RELEASE_OWNER/$repo_name"
+  if [ "$#" -eq 0 ]; then
+    repo="${bulk_repos[$i]}"
+    builder="${repo##*/}"
+    [ "$id" = "${builder%-startos}" ] || die "unexpected package $id in $dir"
+  else
+    origin_url="$(git -C "$dir" remote get-url origin 2>/dev/null || true)"
+    if [ -n "$origin_url" ]; then repo_name="$(basename "${origin_url%.git}")"; else repo_name="$(basename "$dir")"; fi
+    repo="islandbitcoin/$repo_name"
+  fi
+  repo="${RELEASE_OWNER:-${repo%/*}}/${repo##*/}"
   [ -n "$notes" ] || notes="$id $version"
 
   log "  id=$id  version=$version  tag=$tag  repo=$repo  archs=${#s9pks[@]}"

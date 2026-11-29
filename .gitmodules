@@ -40,3 +40,6 @@
 [submodule "packages/syncthing-startos"]
 	path = packages/syncthing-startos
 	url = https://github.com/bobodread876/syncthing-startos.git
+[submodule "packages/kolibri-startos"]
+	path = packages/kolibri-startos
+	url = https://github.com/bobodread876/kolibri-startos.git

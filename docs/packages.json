@@ -52,6 +52,21 @@
       ]
     },
     {
+      "id": "kolibri",
+      "name": "Kolibri",
+      "description": "Teach and learn offline.",
+      "version": "0.19.5:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/szhdromgcsb3fcs4hxsjpsjmd3643wlrgp763xur2ieotr3x6fwa.svg",
+      "site": "https://learningequality.org/kolibri/",
+      "source": "https://github.com/bobodread876/kolibri-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "lightning-server",
       "name": "Lightning Server",
       "description": "Self-hosted Lightning Address server with Nostr zap receipts and payment notifications.",

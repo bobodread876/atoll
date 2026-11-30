@@ -43,3 +43,6 @@
 [submodule "packages/kolibri-startos"]
 	path = packages/kolibri-startos
 	url = https://github.com/bobodread876/kolibri-startos.git
+[submodule "packages/grampsweb-startos"]
+	path = packages/grampsweb-startos
+	url = https://github.com/bobodread876/grampsweb-startos.git

@@ -36,6 +36,21 @@
       ]
     },
     {
+      "id": "grampsweb",
+      "name": "Gramps Web",
+      "description": "Build a family tree together.",
+      "version": "26.11.3:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/co7yjkatbougrrnjwk4zmsmnx4twhjdgjf4l7dzzxvtw4unkc7wa.png",
+      "site": "https://www.grampsweb.org/",
+      "source": "https://github.com/bobodread876/grampsweb-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "kathreftestr",
       "name": "Kathreftestr",
       "description": "Mirror a livestream to Nostr (NIP-53), with Lightning zaps",

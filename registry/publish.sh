@@ -100,6 +100,8 @@ bulk_repos=(
   bobodread876/syncthing-startos
   bobodread876/kolibri-startos
   bobodread876/grampsweb-startos
+  bobodread876/farmos-startos
+  bobodread876/pretix-startos
 )
 if [ "$#" -gt 0 ]; then
   PKG_DIRS=("$@")

@@ -46,3 +46,9 @@
 [submodule "packages/grampsweb-startos"]
 	path = packages/grampsweb-startos
 	url = https://github.com/bobodread876/grampsweb-startos.git
+[submodule "packages/farmos-startos"]
+	path = packages/farmos-startos
+	url = https://github.com/bobodread876/farmos-startos.git
+[submodule "packages/pretix-startos"]
+	path = packages/pretix-startos
+	url = https://github.com/bobodread876/pretix-startos.git

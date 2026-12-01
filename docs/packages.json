@@ -36,6 +36,21 @@
       ]
     },
     {
+      "id": "farmos",
+      "name": "farmOS",
+      "description": "Farm maps and records",
+      "version": "4.0.13:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/rd5c6h3qruq4hjfuvhsv2xjctvh2q73iivdjhb7hav5od2coi6pa.png",
+      "site": "https://farmos.org/",
+      "source": "https://github.com/bobodread876/farmos-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "grampsweb",
       "name": "Gramps Web",
       "description": "Build a family tree together.",
@@ -134,6 +149,21 @@
       "icon": "https://start9.bobodread.com/icons/blake3/35tzwspmkrf7z4drptqup2vvp4aybdr54eaetepnoflwxy5gqp3a.svg",
       "site": "https://paseo.sh/",
       "source": "https://github.com/bobodread876/paseo-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
+      "id": "pretix",
+      "name": "pretix",
+      "description": "Event tickets and door check-in",
+      "version": "2026.10.0:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/xpasae2hb2taliilcalaexivrcn7ckqm5cibhb6rdln62dcdjntq.svg",
+      "site": "https://pretix.eu/",
+      "source": "https://github.com/bobodread876/pretix-startos",
       "platforms": [
         "start9"
       ]

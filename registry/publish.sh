@@ -101,6 +101,7 @@ bulk_repos=(
   bobodread876/kolibri-startos
   bobodread876/grampsweb-startos
   bobodread876/farmos-startos
+  bobodread876/elabftw-startos
   bobodread876/pretix-startos
 )
 if [ "$#" -gt 0 ]; then

@@ -52,3 +52,6 @@
 [submodule "packages/pretix-startos"]
 	path = packages/pretix-startos
 	url = https://github.com/bobodread876/pretix-startos.git
+[submodule "packages/elabftw-startos"]
+	path = packages/elabftw-startos
+	url = https://github.com/bobodread876/elabftw-startos.git

@@ -55,3 +55,6 @@
 [submodule "packages/elabftw-startos"]
 	path = packages/elabftw-startos
 	url = https://github.com/bobodread876/elabftw-startos.git
+[submodule "packages/umap-startos"]
+	path = packages/umap-startos
+	url = https://github.com/bobodread876/umap-startos.git

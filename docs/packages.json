@@ -210,6 +210,19 @@
       "platforms": [
         "start9"
       ]
+    },
+    {
+      "id": "umap",
+      "name": "uMap",
+      "description": "Create and share custom OpenStreetMap maps",
+      "version": "3.8.1:0",
+      "categories": [],
+      "icon": "https://start9.bobodread.com/icons/blake3/6ncqqgv3uq6biofrdwwfooiozxdaimd4vwhqcc6iyds2a5nobmyq.svg",
+      "site": "https://umap-project.org/",
+      "source": "https://github.com/bobodread876/umap-startos",
+      "platforms": [
+        "start9"
+      ]
     }
   ]
 }

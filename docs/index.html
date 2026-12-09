@@ -4,6 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Atoll Community Marketplace</title>
+  <!-- Privacy-friendly analytics by Plausible -->
+  <script async src="https://plausible.io/js/pa-MRsJsiWeYV4-JEvkQdzXP.js"></script>
+  <script>
+    window.plausible = window.plausible || function () {
+      (plausible.q = plausible.q || []).push(arguments);
+    };
+    plausible.init = plausible.init || function (options) {
+      plausible.o = options || {};
+    };
+    plausible.init();
+  </script>
   <meta name="description" content="A sovereign, privacy-first marketplace of self-hosted apps for Umbrel and Start9. Your keys, your node, your relays." />
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -275,6 +286,7 @@
       <div class="cta-row">
         <a class="cta primary" href="#browse"><span aria-hidden="true">⚡</span> Browse apps</a>
         <a class="cta secondary" href="#install">Add to your node</a>
+        <a class="cta secondary" href="https://marketplace.start9.com/?registry=https%3A%2F%2Fstart9.bobodread.com">Open in Start9 Marketplace</a>
       </div>
       <div class="trust">
         <span class="t"><span aria-hidden="true">🔑</span> Self-custodial</span>
@@ -315,7 +327,7 @@
     <p class="sub">Every app in the marketplace runs on hardware you control.</p>
     <div class="features">
       <div class="feature"><div class="fi" aria-hidden="true">🔑</div><h3>Your keys</h3><p>Keys are generated and held on your node — never uploaded, never escrowed. Non-custodial by default.</p></div>
-      <div class="feature"><div class="fi" aria-hidden="true">🧅</div><h3>Private by design</h3><p>No analytics, no trackers, no accounts. Self-hosted on your own box, reachable on your terms.</p></div>
+      <div class="feature"><div class="fi" aria-hidden="true">🧅</div><h3>Private by design</h3><p>Run apps on your own hardware and choose who can reach them.</p></div>
       <div class="feature"><div class="fi" aria-hidden="true">⚡</div><h3>Lightning-native</h3><p>Settle in sats over Lightning. Connect your own wallet via NWC — value flows peer-to-peer.</p></div>
       <div class="feature"><div class="fi" aria-hidden="true">📖</div><h3>Open source</h3><p>Every package is auditable and reproducible. Inspect the source, build it yourself, trust nothing blindly.</p></div>
     </div>
@@ -374,7 +386,7 @@
         </div>
       </div>
     </div>
-    <div class="foot-bottom">© Island Bitcoin · Open-sourced with <span class="heart">♥</span> · One Love.</div>
+    <div class="foot-bottom">© Island Bitcoin · Open-sourced with <span class="heart">♥</span> · One Love. <a href="https://plausible.io/data-policy">Catalog analytics</a></div>
   </footer>
 
   <div id="toast" role="status" aria-live="polite"></div>

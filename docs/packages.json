@@ -185,7 +185,7 @@
       "id": "snipe-it",
       "name": "Snipe-IT",
       "description": "Track equipment and who has it.",
-      "version": "8.8.4:0",
+      "version": "8.8.6:0",
       "categories": [
         "files-and-productivity"
       ],
@@ -200,7 +200,7 @@
       "id": "syncthing",
       "name": "Syncthing",
       "description": "Sync folders between devices",
-      "version": "2.1.7:2",
+      "version": "2.2.0:0",
       "categories": [
         "files-and-productivity"
       ],

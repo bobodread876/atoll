@@ -6,7 +6,7 @@ This directory holds config and scripts for **Island Bitcoin's self-hosted Start
   — https://github.com/Start9Labs/startos-registry-startos/
 - **Host**: running on **Zion**
 - **Public URL**: `https://start9.bobodread.com`
-- **Live packages**: [Atoll catalog](https://islandbitcoin.github.io/atoll/)
+- **Live packages**: [Atoll catalog](https://atoll.bobodread.com/)
 
 ## How the Start9 "store" works
 

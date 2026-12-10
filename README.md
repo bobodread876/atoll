@@ -1,6 +1,6 @@
 # Atoll
 
-Atoll is Island Bitcoin’s independent registry for StartOS and community app store for Umbrel. [Browse the Atoll catalog](https://islandbitcoin.github.io/atoll/) to see the available services, versions and supported platforms.
+Atoll is Island Bitcoin’s independent registry for StartOS and community app store for Umbrel. [Browse the Atoll catalog](https://atoll.bobodread.com/) to see the available services, versions and supported platforms.
 
 ## Add Atoll to StartOS
 

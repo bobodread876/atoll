@@ -170,7 +170,7 @@
       "id": "pretix",
       "name": "pretix",
       "description": "Event tickets and door check-in",
-      "version": "2026.10.0:0",
+      "version": "2026.10.1:0",
       "categories": [
         "files-and-productivity"
       ],

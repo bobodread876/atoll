@@ -104,6 +104,7 @@ bulk_repos=(
   bobodread876/umap-startos
   bobodread876/elabftw-startos
   bobodread876/pretix-startos
+  bobodread876/frigate-nvr-startos
 )
 if [ "$#" -gt 0 ]; then
   PKG_DIRS=("$@")

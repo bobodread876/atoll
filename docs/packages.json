@@ -64,6 +64,21 @@
       ]
     },
     {
+      "id": "frigate-nvr",
+      "name": "Frigate NVR",
+      "description": "Local video recorder for IP cameras",
+      "version": "0.18.4:1",
+      "categories": [
+        "media"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/gjtpiutpqg2uu2zbichstlfwovencr5syihqelwbg3tim7ef4gxq.svg",
+      "site": "https://frigate.video/",
+      "source": "https://github.com/bobodread876/frigate-nvr-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "grampsweb",
       "name": "Gramps Web",
       "description": "Build a family tree together.",

@@ -58,3 +58,6 @@
 [submodule "packages/umap-startos"]
 	path = packages/umap-startos
 	url = https://github.com/bobodread876/umap-startos.git
+[submodule "packages/frigate-nvr-startos"]
+	path = packages/frigate-nvr-startos
+	url = https://github.com/bobodread876/frigate-nvr-startos.git

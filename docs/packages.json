@@ -49,6 +49,21 @@
       ]
     },
     {
+      "id": "endurain",
+      "name": "Endurain",
+      "description": "Personal fitness and activity archive",
+      "version": "0.21.2:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/jld26truds47oowsc6rqswh4mtm2ih2xliuvsnwbeb3hw42gollq.svg",
+      "site": "https://endurain.com/",
+      "source": "https://github.com/bobodread876/endurain-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "farmos",
       "name": "farmOS",
       "description": "Farm maps and records",

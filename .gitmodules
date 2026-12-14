@@ -61,3 +61,6 @@
 [submodule "packages/frigate-nvr-startos"]
 	path = packages/frigate-nvr-startos
 	url = https://github.com/bobodread876/frigate-nvr-startos.git
+[submodule "packages/endurain-startos"]
+	path = packages/endurain-startos
+	url = https://github.com/bobodread876/endurain-startos.git

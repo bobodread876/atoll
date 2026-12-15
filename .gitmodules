@@ -64,3 +64,6 @@
 [submodule "packages/endurain-startos"]
 	path = packages/endurain-startos
 	url = https://github.com/bobodread876/endurain-startos.git
+[submodule "packages/lubelogger-startos"]
+	path = packages/lubelogger-startos
+	url = https://github.com/bobodread876/lubelogger-startos.git

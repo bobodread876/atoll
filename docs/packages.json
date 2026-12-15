@@ -156,6 +156,21 @@
       ]
     },
     {
+      "id": "lubelogger",
+      "name": "LubeLogger",
+      "description": "Track vehicle maintenance, fuel and expenses",
+      "version": "1.7.5:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/jgmkpqxlpdjma2ku47fyku2elmlgtjpwqjaydinxtqjz4a4dwhlq.png",
+      "site": "https://lubelogger.com/",
+      "source": "https://github.com/bobodread876/lubelogger-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "nutcracker",
       "name": "Nutcracker",
       "description": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",

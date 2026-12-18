@@ -106,6 +106,7 @@ bulk_repos=(
   bobodread876/pretix-startos
   bobodread876/endurain-startos
   bobodread876/lubelogger-startos
+  bobodread876/manyfold-startos
   bobodread876/frigate-nvr-startos
 )
 if [ "$#" -gt 0 ]; then

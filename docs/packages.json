@@ -171,6 +171,21 @@
       ]
     },
     {
+      "id": "manyfold",
+      "name": "Manyfold",
+      "description": "A private library for 3D printing",
+      "version": "0.155.0:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/444352nj7yzenqd5cdvwxjyvawfjds3jzdghsuldpwfprq6rhkna.svg",
+      "site": "https://manyfold.app/",
+      "source": "https://github.com/bobodread876/manyfold-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "nutcracker",
       "name": "Nutcracker",
       "description": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",

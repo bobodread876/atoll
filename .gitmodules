@@ -67,3 +67,6 @@
 [submodule "packages/lubelogger-startos"]
 	path = packages/lubelogger-startos
 	url = https://github.com/bobodread876/lubelogger-startos.git
+[submodule "packages/manyfold-startos"]
+	path = packages/manyfold-startos
+	url = https://github.com/bobodread876/manyfold-startos.git

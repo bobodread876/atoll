@@ -39,7 +39,7 @@
       "id": "elabftw",
       "name": "eLabFTW",
       "description": "Electronic lab notebook and research inventory",
-      "version": "6.1.2:0",
+      "version": "6.1.3:0",
       "categories": [],
       "icon": "https://start9.bobodread.com/icons/blake3/dfhjglxykyadz766numadelvvukntjcnw4rxkdnhc6ehxduy4nvq.svg",
       "site": "https://www.elabftw.net/",
@@ -67,7 +67,7 @@
       "id": "farmos",
       "name": "farmOS",
       "description": "Farm maps and records",
-      "version": "4.1.0:0",
+      "version": "4.1.1:0",
       "categories": [
         "files-and-productivity"
       ],
@@ -230,7 +230,7 @@
       "id": "pretix",
       "name": "pretix",
       "description": "Event tickets and door check-in",
-      "version": "2026.10.1:0",
+      "version": "2026.10.2:0",
       "categories": [
         "files-and-productivity"
       ],

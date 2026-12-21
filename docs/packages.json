@@ -283,6 +283,21 @@
       "platforms": [
         "start9"
       ]
+    },
+    {
+      "id": "wakapi",
+      "name": "Wakapi",
+      "description": "Private coding activity by project and language",
+      "version": "2.20.0:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/xli3ksuorsr6wvca4yw5w3fjkonec7gslwqhwsn344sin24gna6q.svg",
+      "site": "https://wakapi.dev/",
+      "source": "https://github.com/bobodread876/wakapi-startos",
+      "platforms": [
+        "start9"
+      ]
     }
   ]
 }

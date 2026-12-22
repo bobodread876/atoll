@@ -64,6 +64,21 @@
       ]
     },
     {
+      "id": "expenseowl",
+      "name": "ExpenseOwl",
+      "description": "Track household expenses in your browser",
+      "version": "5.2.1:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/fp2j3cbe4zpg4ufwq33vmk37wdxkgvfsvehdal4dhjn6vdocaovq.svg",
+      "site": "https://github.com/Tanq16/ExpenseOwl",
+      "source": "https://github.com/bobodread876/expenseowl-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "farmos",
       "name": "farmOS",
       "description": "Farm maps and records",

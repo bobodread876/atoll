@@ -46,6 +46,22 @@
     "state": "review",
     "version": "0.18.4:1"
   },
+  "gokapi": {
+    "architectures": {
+      "aarch64": "03799b73c40075399336a1baaeccaed9d57bbf1c97febc38040e2dd86b1c4411",
+      "x86_64": "9ed4256f2d40263f12941a0a52787374728b519f4c5555c0f9a13b06b485eb75"
+    },
+    "checked": "2026-12-22",
+    "scans": {
+      "aarch64": "77cf8ed347b34b3c80088b5f11dc30972937a578f8e4957a9596af545f0c8144",
+      "browser": "b9fd31e2977d8a3cf93f3bb73629e3251f3e8b6febceb9435949b296158388da",
+      "wrapper": "92057b1fb5c8fc9cf8c8cff5bccb4878ea01698d7962b6a7e82dd41f6f3c9d58",
+      "x86_64": "8911f3f76cd783a71b1d3f3a94f93998e17bc36435b91b3b8dd69eb539621065"
+    },
+    "source": "e8bea813879c6845d6e8697356d5065173d120b8",
+    "state": "clear",
+    "version": "2.2.4:0"
+  },
   "kolibri": {
     "architectures": {
       "aarch64": "1208110997326082d2bd083e723e2269ca274e4b0b1e0881174268b8828929e0",

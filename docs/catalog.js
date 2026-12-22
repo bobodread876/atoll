@@ -38,13 +38,16 @@
     if (now-day>=2*86400000) return ["Recheck due","pending","Last complete check on "+row.checked+". Current coverage is pending."];
     return ["No known CVEs","clear","Atoll found no known vulnerabilities in the checked components on "+row.checked+". New issues can emerge."];
   }
-  function securityLabel(app, detail) {
-    const [label,state,explanation]=checkStatus(app);
-    const badge=el("span",label,"security "+state);
+  function securityLabel(app, detail, platform) {
+    // The signed StartOS inventory cannot clear a separate Umbrel image.
+    const [label,state,explanation]=platform==="start9" ? checkStatus(app) :
+      ["Check pending","pending","Atoll has not verified this platform’s image."];
+    const prefix=app.platforms.length>1 ? platformName(platform)+" · " : "";
+    const badge=el("span",prefix+label,"security "+state);
     const when=checks?.[app.id]?.checked;
     if (state==="clear") { const date=el("time"," · "+when); date.dateTime=when; badge.append(date); }
     badge.title=explanation;
-    detail.append(el("p",explanation,"security-note"));
+    detail.append(el("p",prefix+explanation,"security-note"));
     return badge;
   }
   function card(app) {
@@ -59,7 +62,9 @@
     }
     detail.append(el("summary","App details"),el("p",[app.version && "v"+app.version,...(app.categories||[]).map(c=>categories[c]||c)].filter(Boolean).join(" · "),"meta"),links);
     c.append(icon,el("h3",app.name),el("p",app.description),el("span",(app.platforms||[]).map(platformName).join(" · "),"meta"));
-    if (app.platforms.includes("start9")) c.append(securityLabel(app,detail));
+    for (const platform of app.platforms) {
+      if (!$("platform").value || platform===$("platform").value) c.append(securityLabel(app,detail,platform));
+    }
     c.append(detail);
     return c;
   }
@@ -92,12 +97,15 @@
     for (const id of [...new Set(apps.flatMap(a=>a.categories||[]))].sort((a,b)=>(categories[a]||a).localeCompare(categories[b]||b))) $("category").add(new Option(categories[id]||id,id));
     for (const id of ["search","platform","category"]) $(id).addEventListener(id==="search"?"input":"change",()=>{page=0;render()});
     render();
-    document.addEventListener("visibilitychange",()=>{
+    // Recheck time limits even on an always-visible display.
+    const expireChecks=()=>{
       if (!document.hidden) document.querySelectorAll("#grid .security.clear").forEach(b=>{
         const day=Date.parse(b.querySelector("time").dateTime+"T00:00:00Z");
         if (Date.now()-day>=2*86400000) render();
       });
-    });
+    };
+    document.addEventListener("visibilitychange",expireChecks);
+    setInterval(expireChecks,60000);
   }).catch(()=>{$("grid").textContent="The catalog could not load. Reload the page or use the Start9 Marketplace link above."});
   document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{
     try {await navigator.clipboard.writeText(b.dataset.copy);$("copy-status").textContent="Address copied."}catch{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);$("copy-status").textContent="Address selected. Use your device’s Copy command."}

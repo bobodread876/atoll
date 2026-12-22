@@ -133,6 +133,25 @@
       }
     },
     {
+      "id": "gokapi",
+      "name": "Gokapi",
+      "description": "Share files with links that expire after a time or download limit",
+      "version": "2.2.4:0",
+      "signedBuilds": {
+        "aarch64": "03799b73c40075399336a1baaeccaed9d57bbf1c97febc38040e2dd86b1c4411",
+        "x86_64": "9ed4256f2d40263f12941a0a52787374728b519f4c5555c0f9a13b06b485eb75"
+      },
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/ub7mc6fmk7xenptf2k65dhsez5nivv5grk3weo7zncayncfltluq.png",
+      "site": "https://gokapi.readthedocs.io/en/stable/",
+      "source": "https://github.com/bobodread876/gokapi-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "grampsweb",
       "name": "Gramps Web",
       "description": "Build a family tree together.",

@@ -76,3 +76,6 @@
 [submodule "packages/expenseowl-startos"]
 	path = packages/expenseowl-startos
 	url = https://github.com/bobodread876/expenseowl-startos.git
+[submodule "packages/gokapi-startos"]
+	path = packages/gokapi-startos
+	url = https://github.com/bobodread876/gokapi-startos.git

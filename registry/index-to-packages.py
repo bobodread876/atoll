@@ -3,7 +3,7 @@
 
 Usage: start-cli ... registry package index | index-to-packages.py <out.json> <registry-url> <umbrel-store>
 """
-import json, re, sys
+import hashlib, json, re, sys
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -39,6 +39,20 @@ for path in sorted(store.glob("atoll-*/umbrel-app.yml")):
         sys.exit(f"Umbrel app ID does not match its directory: {path}")
     umbrel[app["id"][len("atoll-"):]] = app
 
+def signed_builds(version):
+    """Bind a security check to every signed package offered in the index."""
+    builds = {}
+    for selector, package in version.get("s9pks", []):
+        if not package.get("signatures") or not package.get("commitment") or not selector.get("arch"):
+            return {}
+        for cpu in selector["arch"]:
+            if cpu in builds:
+                return {}
+            encoded = json.dumps(package["commitment"], sort_keys=True).encode()
+            builds[cpu] = hashlib.sha256(encoded).hexdigest()
+    return dict(sorted(builds.items()))
+
+
 pkgs = []
 for pid, p in d.get("packages", {}).items():
     versions = p.get("versions", {})
@@ -56,6 +70,7 @@ for pid, p in d.get("packages", {}).items():
         "name": v.get("title", pid),
         "description": short.get("en_US", ""),
         "version": ver,
+        "signedBuilds": signed_builds(v),
         "categories": p.get("categories", []),
         "icon": urljoin(registry_url + "icons/", v["icon"]) if v.get("icon") else None,
         "site": v.get("marketingUrl"),                            # landing page (null -> page falls back to README)

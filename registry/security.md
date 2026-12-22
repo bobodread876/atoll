@@ -16,3 +16,7 @@ Record each reviewed package in docs/security.json by ID with the exact version,
 Use clear only after independent review of the version and complete inventories. The scans object contains SHA-256 digests of the final report for each architecture, the wrapper dependencies and the browser dependency inventory. Keep the underlying reports with the release evidence. Rescan every artifact after changes. Incomplete scans, unresolved advisories or affected components block new releases.
 
 Run node registry/test-security.cjs before merging the catalog refresh. This checks the links between records and builds. The release process verifies the actual packages and evidence.
+
+## Platform boundaries
+
+The StartOS release gate requires zero known CVEs. The signed evidence applies to StartOS only. Every other platform is marked pending until its own immutable image and review evidence can be verified. Never copy a result across platforms, even for the same app version.

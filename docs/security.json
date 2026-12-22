@@ -35,6 +35,22 @@
     "state": "clear",
     "version": "5.2.1:0"
   },
+  "ezbookkeeping": {
+    "architectures": {
+      "aarch64": "36368c576d4d6486fc5813b27da372ead77281756ca19f02364052aa9fe66699",
+      "x86_64": "96d8ac912e9b18552b1103388f4b3d17139a682ba6997052ce1b596f25e4aaeb"
+    },
+    "checked": "2026-12-22",
+    "scans": {
+      "aarch64": "cba5c1e85254719b8169593f4baefd90cb69ed42c9f9e9dca6020594034f7e47",
+      "browser": "5e03e386cb202a1654e22a8eadc73b42800fc2ef0118c226c0987f04e231530e",
+      "wrapper": "a2d244fa2ebad129ee26fb235acf5ec8cab9de2e25692af9877ce9e75565eb6b",
+      "x86_64": "489743488b6688cc0739726544d97f825f6296e9fd43909fd3a7afc2b2e23199"
+    },
+    "source": "fa5a1fb821ddd017d9fe1507b615c56fa13afed1",
+    "state": "clear",
+    "version": "2.2.0:0"
+  },
   "frigate-nvr": {
     "advisory": "GHSA-w3c4-957q-2jw4",
     "architectures": {

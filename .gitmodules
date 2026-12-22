@@ -79,3 +79,6 @@
 [submodule "packages/gokapi-startos"]
 	path = packages/gokapi-startos
 	url = https://github.com/bobodread876/gokapi-startos.git
+[submodule "packages/ezbookkeeping-startos"]
+	path = packages/ezbookkeeping-startos
+	url = https://github.com/bobodread876/ezbookkeeping-startos.git

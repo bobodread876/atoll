@@ -108,6 +108,7 @@ bulk_repos=(
   bobodread876/lubelogger-startos
   bobodread876/manyfold-startos
   bobodread876/wakapi-startos
+  bobodread876/ezbookkeeping-startos
   bobodread876/gokapi-startos
   bobodread876/expenseowl-startos
   bobodread876/frigate-nvr-startos

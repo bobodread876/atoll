@@ -17,8 +17,8 @@
   </script>
   <meta name="description" content="Browse open-source apps for StartOS and Umbrel from Island Bitcoin’s independent Atoll Marketplace." />
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="lagoon.css">
-  <script defer src="catalog.js"></script>
+  <link rel="stylesheet" href="lagoon.css?v=checks1">
+  <script defer src="catalog.js?v=checks1"></script>
 </head>
 <body>
   <a class="skip" href="#browse">Skip to catalog</a>
@@ -36,6 +36,7 @@
     <section class="wrap library" id="browse" aria-labelledby="catalog-title">
       <div class="title-row"><h2 id="catalog-title">Explore the catalog</h2><span class="eyebrow" id="result-count" role="status"></span></div>
       <div class="tools"><label>Search apps<input id="search" type="search" placeholder="Name or keyword" autocomplete="off"></label><label>Platform<select id="platform"><option value="">All platforms</option><option value="start9">StartOS</option><option value="umbrel">Umbrel</option></select></label><label>Category<select id="category"><option value="">All categories</option></select></label></div>
+      <p class="security-policy">Atoll checks StartOS packages for known vulnerabilities. New releases must have zero known CVEs. Open App details for each package’s status.</p>
       <div id="grid"><p>Loading apps…</p></div><div id="pager"></div><noscript>Enable JavaScript to search the catalog, or open the Start9 Marketplace above.</noscript>
     </section>
     <section class="setup" id="install"><div class="wrap"><p class="eyebrow">Setup guide</p><h2>Add the store to your server</h2><div class="guides"><article><h3>StartOS</h3><p>Under System, open Marketplace and choose <strong>Add custom registry</strong>. Paste this address.</p><div class="addr"><code>https://start9.bobodread.com</code><button data-copy="https://start9.bobodread.com" type="button" aria-label="Copy StartOS address">Copy</button></div></article><article><h3>Umbrel</h3><p>In the App Store menu, choose <strong>Add community store</strong>. Paste this address.</p><div class="addr"><code>https://github.com/islandbitcoin/atoll-store</code><button data-copy="https://github.com/islandbitcoin/atoll-store" type="button" aria-label="Copy Umbrel address">Copy</button></div></article></div><span id="copy-status" role="status"></span></div></section>

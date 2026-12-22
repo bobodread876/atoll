@@ -18,7 +18,11 @@
       "source": "https://github.com/islandbitcoin/atoll-recovery-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "861fb756cbeb717bffb9bce20b4f7c85ab8051b158bb2f192c3a8a765ee2ce47",
+        "x86_64": "28a66eae82b62dd991456544a7e75d8fb36d10242d2997598603e881cdf94f4c"
+      }
     },
     {
       "id": "beszel",
@@ -46,7 +50,11 @@
       "source": "https://github.com/bobodread876/elabftw-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "ebe0772a9b9eea4abb5a576fc8408d2f0b7d7094e227618a4b68feded8c8ca1c",
+        "x86_64": "3774557643cadf9347df415d377db21dd7f36d7d11360b7e35419c91d9867c81"
+      }
     },
     {
       "id": "endurain",
@@ -61,7 +69,11 @@
       "source": "https://github.com/bobodread876/endurain-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "66cb7d4bacde5fdd3f5207b9eb89c7687539b52d8740a896c51b0f75df0cfd2f",
+        "x86_64": "0b07a1d1fbf46c1315c742f03c616fa11ac4a5dcd44409d409ef57e46e87e424"
+      }
     },
     {
       "id": "expenseowl",
@@ -76,7 +88,11 @@
       "source": "https://github.com/bobodread876/expenseowl-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "9b0b3e9a62a874b710b3e2d41f2d7469ce360620c0fd25344a4f2844f612f5f9",
+        "x86_64": "7f91f8f5770af43fe6cd9a6827c2fd761cf0be76ed6c25e370a8c8be5f1d6930"
+      }
     },
     {
       "id": "farmos",
@@ -91,7 +107,11 @@
       "source": "https://github.com/bobodread876/farmos-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "53af3414d5c287d8040e7d1c30998beea2f0f05fa9bc2e3aabb708259c22e7ce",
+        "x86_64": "c49b98b1b53ba4d462cab921d22a496810551921698c496e833d3c569f8fe25d"
+      }
     },
     {
       "id": "frigate-nvr",
@@ -106,7 +126,11 @@
       "source": "https://github.com/bobodread876/frigate-nvr-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "86b764a9c8219c62dfd3c6951036b1b4d3ecbf118dfb03fc0fec8a801d4cbb7c",
+        "x86_64": "af4383675e8a3b5de5ec64f48c7fbc3862ef441884d13db15fe5a60a471af7ba"
+      }
     },
     {
       "id": "grampsweb",
@@ -121,7 +145,11 @@
       "source": "https://github.com/bobodread876/grampsweb-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "3540f1fd5b67c11ba76340c44ee8e3cd02b4c890c638bffe43ac79a3f979264c",
+        "x86_64": "e9f9859050487195f0804eec650c3d1b8e0fd7c5738fb5261e4171d4652b2ef6"
+      }
     },
     {
       "id": "kathreftestr",
@@ -137,7 +165,11 @@
       "platforms": [
         "start9",
         "umbrel"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "7e82c601388d1031f6b31ae6716a3bb6571355ab4e6a7a962b4d25614b42428c",
+        "x86_64": "9df3a3f090ce4fb0c1e403dac9c329832807f3c4a50337d9269dd5c5dffc21e5"
+      }
     },
     {
       "id": "kolibri",
@@ -152,7 +184,11 @@
       "source": "https://github.com/bobodread876/kolibri-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "1208110997326082d2bd083e723e2269ca274e4b0b1e0881174268b8828929e0",
+        "x86_64": "14f1bce8d2f9c80aa075998d9f4d5e3458dae11724af411549a3148de149be0f"
+      }
     },
     {
       "id": "lightning-server",
@@ -168,7 +204,11 @@
       "platforms": [
         "start9",
         "umbrel"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "a5774f171f7cf4dd89a61e714f3e1c24c74eeb9aeac77816e95599b230b81a6c",
+        "x86_64": "c621d7bec2aafe23da3445e5f91a9ef7c5f74846268fac1d427bd7d255d90ea6"
+      }
     },
     {
       "id": "lubelogger",
@@ -183,7 +223,11 @@
       "source": "https://github.com/bobodread876/lubelogger-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "eaa446fef32f73dccc1e21d69b3f4bab27b8b3ad926edbe286107b39526b5fd7",
+        "x86_64": "314ae29e1115c54f4121178a6ee023b6c1a4aed227d5c3e052041eb37b794e05"
+      }
     },
     {
       "id": "manyfold",
@@ -198,7 +242,11 @@
       "source": "https://github.com/bobodread876/manyfold-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "e268175629a1db64c601994062287f01a4d9af155237c22cd96919187a4e5feb",
+        "x86_64": "05d64bccef5c927c61381ccc1ad191470900747a974aea9e1fe313f0054e7516"
+      }
     },
     {
       "id": "nutcracker",
@@ -211,7 +259,10 @@
       "source": "https://github.com/bobodread876/nutcracker-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "x86_64": "14cd0b37eb992a5b882a51e89da06118334c76982c7bd30ed8c1cb024a9e90ae"
+      }
     },
     {
       "id": "pactd",
@@ -239,7 +290,11 @@
       "source": "https://github.com/bobodread876/paseo-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "2ef40b534917aceda23434642d578081c4ecdce2b953c4d0726b04da45f073f8",
+        "x86_64": "fb3d1d3e99ca959ae7be2d42d73f181213659c813d51cc04f9c4ecd03358b799"
+      }
     },
     {
       "id": "pretix",
@@ -254,7 +309,10 @@
       "source": "https://github.com/bobodread876/pretix-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "x86_64": "49337db9664a5ad4f2964386b785c6500ed16d8c2d273fe91a5c04febfbb5d81"
+      }
     },
     {
       "id": "snipe-it",
@@ -269,7 +327,11 @@
       "source": "https://github.com/bobodread876/snipe-it-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "051456364a76fe9281fafd667a1fa461fb9bcecd7b3173f70c1f698ba715933e",
+        "x86_64": "6077ae65bf8c4209d44f88614b03994cb742b0fd4d0336e70ae9f1337b4db63b"
+      }
     },
     {
       "id": "syncthing",
@@ -284,7 +346,11 @@
       "source": "https://github.com/bobodread876/syncthing-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "0def1a58b45e4a5d89e3b01ad5eb2a18730d75b95fd88926886443af81cfafbe",
+        "x86_64": "4f2acc34f5bac84e0a639d686df9cb4988e29c54a6d3c82e44d19c6db660b601"
+      }
     },
     {
       "id": "umap",
@@ -297,7 +363,11 @@
       "source": "https://github.com/bobodread876/umap-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "90f8f5533a2740da414ceafcf29d74f61df63ca916bc8e339760b966d105d657",
+        "x86_64": "cafe06eff546f34dae694b92c22e649051749f908e32c4471040469ed3bd6023"
+      }
     },
     {
       "id": "wakapi",
@@ -312,7 +382,11 @@
       "source": "https://github.com/bobodread876/wakapi-startos",
       "platforms": [
         "start9"
-      ]
+      ],
+      "signedBuilds": {
+        "aarch64": "301b50f36a2fc3f0f406d2db3178e59bbc6477796149c171e7e736fec2d92ef5",
+        "x86_64": "48d21acf6b9b74ee647da7d88947d55a07f202eb2b24d1417162be43e42dc227"
+      }
     }
   ]
 }

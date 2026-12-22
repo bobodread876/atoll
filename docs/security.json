@@ -1,0 +1,99 @@
+{
+  "elabftw": {
+    "architectures": {
+      "aarch64": "ebe0772a9b9eea4abb5a576fc8408d2f0b7d7094e227618a4b68feded8c8ca1c",
+      "x86_64": "3774557643cadf9347df415d377db21dd7f36d7d11360b7e35419c91d9867c81"
+    },
+    "checked": "2026-12-22",
+    "source": "8d36cc3d3b3f1fccc0416a842d53cacbc8a1a907",
+    "state": "review",
+    "version": "6.1.3:0"
+  },
+  "endurain": {
+    "architectures": {
+      "aarch64": "66cb7d4bacde5fdd3f5207b9eb89c7687539b52d8740a896c51b0f75df0cfd2f",
+      "x86_64": "0b07a1d1fbf46c1315c742f03c616fa11ac4a5dcd44409d409ef57e46e87e424"
+    },
+    "checked": "2026-12-22",
+    "source": "e8c2a6b3c54fd7087b08e41837da03b4b4c94b00",
+    "state": "review",
+    "version": "0.21.2:0"
+  },
+  "expenseowl": {
+    "architectures": {
+      "aarch64": "9b0b3e9a62a874b710b3e2d41f2d7469ce360620c0fd25344a4f2844f612f5f9",
+      "x86_64": "7f91f8f5770af43fe6cd9a6827c2fd761cf0be76ed6c25e370a8c8be5f1d6930"
+    },
+    "checked": "2026-12-22",
+    "scans": {
+      "aarch64": "a0d8b6877ff9d364262a5e7e3f49e2d52e89f18d4ef2d965a1c69b2746f2b1ff",
+      "browser": "92efa09523e718982089148e08684fd605de6ce268f88ff5476f6929e1fcaecc",
+      "wrapper": "885ce661a58f175cd927dd7a587dc38d952cde25ff0bc5eab3f08dad985e07dc",
+      "x86_64": "d808c1c596b58731bb8db11ef00458a20301ed3d14f30256648d5b882f3ad2a0"
+    },
+    "source": "f06939e565368c8ac7fbbecb0a56f533a301f7ef",
+    "state": "clear",
+    "version": "5.2.1:0"
+  },
+  "frigate-nvr": {
+    "advisory": "GHSA-w3c4-957q-2jw4",
+    "architectures": {
+      "aarch64": "86b764a9c8219c62dfd3c6951036b1b4d3ecbf118dfb03fc0fec8a801d4cbb7c",
+      "x86_64": "af4383675e8a3b5de5ec64f48c7fbc3862ef441884d13db15fe5a60a471af7ba"
+    },
+    "checked": "2026-12-22",
+    "source": "6e6be2adcfe1ec801c27f621707abb630d668139",
+    "state": "review",
+    "version": "0.18.4:1"
+  },
+  "kolibri": {
+    "architectures": {
+      "aarch64": "1208110997326082d2bd083e723e2269ca274e4b0b1e0881174268b8828929e0",
+      "x86_64": "14f1bce8d2f9c80aa075998d9f4d5e3458dae11724af411549a3148de149be0f"
+    },
+    "checked": "2026-12-22",
+    "source": "5e2bc70357743c38ddc35a4cd3767b95fe337447",
+    "state": "review",
+    "version": "0.19.5:0"
+  },
+  "lubelogger": {
+    "architectures": {
+      "aarch64": "eaa446fef32f73dccc1e21d69b3f4bab27b8b3ad926edbe286107b39526b5fd7",
+      "x86_64": "314ae29e1115c54f4121178a6ee023b6c1a4aed227d5c3e052041eb37b794e05"
+    },
+    "checked": "2026-12-22",
+    "source": "4dced5052698c1395ee55ff790d0176f99f97b7e",
+    "state": "review",
+    "version": "1.7.5:0"
+  },
+  "manyfold": {
+    "architectures": {
+      "aarch64": "e268175629a1db64c601994062287f01a4d9af155237c22cd96919187a4e5feb",
+      "x86_64": "05d64bccef5c927c61381ccc1ad191470900747a974aea9e1fe313f0054e7516"
+    },
+    "checked": "2026-12-22",
+    "source": "fb099f7f58dbc5863e69ca51df192f0204dc0668",
+    "state": "review",
+    "version": "0.155.0:0"
+  },
+  "paseo": {
+    "architectures": {
+      "aarch64": "2ef40b534917aceda23434642d578081c4ecdce2b953c4d0726b04da45f073f8",
+      "x86_64": "fb3d1d3e99ca959ae7be2d42d73f181213659c813d51cc04f9c4ecd03358b799"
+    },
+    "checked": "2026-12-22",
+    "source": "2aaabf0864ea2ab7e0a1868c3a8ec8318ab298fd",
+    "state": "review",
+    "version": "0.21.4:0"
+  },
+  "syncthing": {
+    "architectures": {
+      "aarch64": "0def1a58b45e4a5d89e3b01ad5eb2a18730d75b95fd88926886443af81cfafbe",
+      "x86_64": "4f2acc34f5bac84e0a639d686df9cb4988e29c54a6d3c82e44d19c6db660b601"
+    },
+    "checked": "2026-12-22",
+    "source": "445971a79936dd809fa095daf0c28f52f951531e",
+    "state": "review",
+    "version": "2.2.0:0"
+  }
+}

@@ -73,3 +73,6 @@
 [submodule "packages/wakapi-startos"]
 	path = packages/wakapi-startos
 	url = https://github.com/bobodread876/wakapi-startos.git
+[submodule "packages/expenseowl-startos"]
+	path = packages/expenseowl-startos
+	url = https://github.com/bobodread876/expenseowl-startos.git

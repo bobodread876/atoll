@@ -95,6 +95,25 @@
       }
     },
     {
+      "id": "ezbookkeeping",
+      "name": "ezBookkeeping",
+      "description": "Track spending, balances and receipts on your server",
+      "version": "2.2.0:0",
+      "signedBuilds": {
+        "aarch64": "36368c576d4d6486fc5813b27da372ead77281756ca19f02364052aa9fe66699",
+        "x86_64": "96d8ac912e9b18552b1103388f4b3d17139a682ba6997052ce1b596f25e4aaeb"
+      },
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/gv6epcvcmu7tteusznfiolrws74v2lakxnqvjlln726l24ljpweq.png",
+      "site": "https://github.com/mayswind/ezbookkeeping",
+      "source": "https://github.com/bobodread876/ezbookkeeping-startos",
+      "platforms": [
+        "start9"
+      ]
+    },
+    {
       "id": "farmos",
       "name": "farmOS",
       "description": "Farm maps and records",

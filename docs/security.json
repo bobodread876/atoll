@@ -1,12 +1,25 @@
 {
+  "atoll-recovery": {
+    "architectures": {
+      "aarch64": "861fb756cbeb717bffb9bce20b4f7c85ab8051b158bb2f192c3a8a765ee2ce47",
+      "x86_64": "28a66eae82b62dd991456544a7e75d8fb36d10242d2997598603e881cdf94f4c"
+    },
+    "checked": "2026-12-23",
+    "source": "95e88da5a9bce09846642017000913faaf5daa98",
+    "state": "review",
+    "version": "0.1.0-beta.7:2"
+  },
   "elabftw": {
     "architectures": {
       "aarch64": "ebe0772a9b9eea4abb5a576fc8408d2f0b7d7094e227618a4b68feded8c8ca1c",
       "x86_64": "3774557643cadf9347df415d377db21dd7f36d7d11360b7e35419c91d9867c81"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-144304"
+    ],
     "source": "8d36cc3d3b3f1fccc0416a842d53cacbc8a1a907",
-    "state": "review",
+    "state": "affected",
     "version": "6.1.3:0"
   },
   "endurain": {
@@ -14,7 +27,7 @@
       "aarch64": "66cb7d4bacde5fdd3f5207b9eb89c7687539b52d8740a896c51b0f75df0cfd2f",
       "x86_64": "0b07a1d1fbf46c1315c742f03c616fa11ac4a5dcd44409d409ef57e46e87e424"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "source": "e8c2a6b3c54fd7087b08e41837da03b4b4c94b00",
     "state": "review",
     "version": "0.21.2:0"
@@ -40,16 +53,20 @@
       "aarch64": "36368c576d4d6486fc5813b27da372ead77281756ca19f02364052aa9fe66699",
       "x86_64": "96d8ac912e9b18552b1103388f4b3d17139a682ba6997052ce1b596f25e4aaeb"
     },
-    "checked": "2026-12-22",
-    "scans": {
-      "aarch64": "cba5c1e85254719b8169593f4baefd90cb69ed42c9f9e9dca6020594034f7e47",
-      "browser": "5e03e386cb202a1654e22a8eadc73b42800fc2ef0118c226c0987f04e231530e",
-      "wrapper": "a2d244fa2ebad129ee26fb235acf5ec8cab9de2e25692af9877ce9e75565eb6b",
-      "x86_64": "489743488b6688cc0739726544d97f825f6296e9fd43909fd3a7afc2b2e23199"
-    },
+    "checked": "2026-12-23",
     "source": "fa5a1fb821ddd017d9fe1507b615c56fa13afed1",
-    "state": "clear",
+    "state": "review",
     "version": "2.2.0:0"
+  },
+  "farmos": {
+    "architectures": {
+      "aarch64": "53af3414d5c287d8040e7d1c30998beea2f0f05fa9bc2e3aabb708259c22e7ce",
+      "x86_64": "c49b98b1b53ba4d462cab921d22a496810551921698c496e833d3c569f8fe25d"
+    },
+    "checked": "2026-12-23",
+    "source": "746159ab34f5b63734904f215f4842ccd9e42277",
+    "state": "review",
+    "version": "4.1.1:0"
   },
   "frigate-nvr": {
     "advisory": "GHSA-w3c4-957q-2jw4",
@@ -57,9 +74,12 @@
       "aarch64": "86b764a9c8219c62dfd3c6951036b1b4d3ecbf118dfb03fc0fec8a801d4cbb7c",
       "x86_64": "af4383675e8a3b5de5ec64f48c7fbc3862ef441884d13db15fe5a60a471af7ba"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2025-62727"
+    ],
     "source": "6e6be2adcfe1ec801c27f621707abb630d668139",
-    "state": "review",
+    "state": "affected",
     "version": "0.18.4:1"
   },
   "gokapi": {
@@ -78,22 +98,61 @@
     "state": "clear",
     "version": "2.2.4:0"
   },
+  "grampsweb": {
+    "architectures": {
+      "aarch64": "3540f1fd5b67c11ba76340c44ee8e3cd02b4c890c638bffe43ac79a3f979264c",
+      "x86_64": "e9f9859050487195f0804eec650c3d1b8e0fd7c5738fb5261e4171d4652b2ef6"
+    },
+    "checked": "2026-12-23",
+    "source": "3c88a11dd672b575d77b47cfebf1e12d4e40046c",
+    "state": "review",
+    "version": "26.11.3:0"
+  },
+  "kathreftestr": {
+    "architectures": {
+      "aarch64": "7e82c601388d1031f6b31ae6716a3bb6571355ab4e6a7a962b4d25614b42428c",
+      "x86_64": "9df3a3f090ce4fb0c1e403dac9c329832807f3c4a50337d9269dd5c5dffc21e5"
+    },
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-144684"
+    ],
+    "source": "7d9f638b3a08b3518e7908b18eae93ad51f2d6de",
+    "state": "affected",
+    "version": "0.1.2:2"
+  },
   "kolibri": {
     "architectures": {
       "aarch64": "1208110997326082d2bd083e723e2269ca274e4b0b1e0881174268b8828929e0",
       "x86_64": "14f1bce8d2f9c80aa075998d9f4d5e3458dae11724af411549a3148de149be0f"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-144304"
+    ],
     "source": "5e2bc70357743c38ddc35a4cd3767b95fe337447",
-    "state": "review",
+    "state": "affected",
     "version": "0.19.5:0"
+  },
+  "lightning-server": {
+    "architectures": {
+      "aarch64": "a5774f171f7cf4dd89a61e714f3e1c24c74eeb9aeac77816e95599b230b81a6c",
+      "x86_64": "c621d7bec2aafe23da3445e5f91a9ef7c5f74846268fac1d427bd7d255d90ea6"
+    },
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-144684"
+    ],
+    "source": "e8d6c0eb006c6155f1e5234087e3b6739522dae7",
+    "state": "affected",
+    "version": "0.2.2:2"
   },
   "lubelogger": {
     "architectures": {
       "aarch64": "eaa446fef32f73dccc1e21d69b3f4bab27b8b3ad926edbe286107b39526b5fd7",
       "x86_64": "314ae29e1115c54f4121178a6ee023b6c1a4aed227d5c3e052041eb37b794e05"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "source": "4dced5052698c1395ee55ff790d0176f99f97b7e",
     "state": "review",
     "version": "1.7.5:0"
@@ -103,29 +162,83 @@
       "aarch64": "e268175629a1db64c601994062287f01a4d9af155237c22cd96919187a4e5feb",
       "x86_64": "05d64bccef5c927c61381ccc1ad191470900747a974aea9e1fe313f0054e7516"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-140016"
+    ],
     "source": "fb099f7f58dbc5863e69ca51df192f0204dc0668",
-    "state": "review",
+    "state": "affected",
     "version": "0.155.0:0"
+  },
+  "nutcracker": {
+    "architectures": {
+      "x86_64": "14cd0b37eb992a5b882a51e89da06118334c76982c7bd30ed8c1cb024a9e90ae"
+    },
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2025-62727",
+      "CVE-2026-144304"
+    ],
+    "source": "8ae88405b2f1083285acabf7416fd7becbcf81e6",
+    "state": "affected",
+    "version": "0.22.1:11"
   },
   "paseo": {
     "architectures": {
       "aarch64": "2ef40b534917aceda23434642d578081c4ecdce2b953c4d0726b04da45f073f8",
       "x86_64": "fb3d1d3e99ca959ae7be2d42d73f181213659c813d51cc04f9c4ecd03358b799"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-144684"
+    ],
     "source": "2aaabf0864ea2ab7e0a1868c3a8ec8318ab298fd",
-    "state": "review",
+    "state": "affected",
     "version": "0.21.4:0"
+  },
+  "pretix": {
+    "architectures": {
+      "x86_64": "49337db9664a5ad4f2964386b785c6500ed16d8c2d273fe91a5c04febfbb5d81"
+    },
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-144684"
+    ],
+    "source": "e4a98711a81003153b5d23ed05d623697583a4f1",
+    "state": "affected",
+    "version": "2026.10.2:0"
+  },
+  "snipe-it": {
+    "architectures": {
+      "aarch64": "051456364a76fe9281fafd667a1fa461fb9bcecd7b3173f70c1f698ba715933e",
+      "x86_64": "6077ae65bf8c4209d44f88614b03994cb742b0fd4d0336e70ae9f1337b4db63b"
+    },
+    "checked": "2026-12-23",
+    "source": "735ca86c6575e925161a5c010815cc605f8a7335",
+    "state": "review",
+    "version": "8.8.6:0"
   },
   "syncthing": {
     "architectures": {
       "aarch64": "0def1a58b45e4a5d89e3b01ad5eb2a18730d75b95fd88926886443af81cfafbe",
       "x86_64": "4f2acc34f5bac84e0a639d686df9cb4988e29c54a6d3c82e44d19c6db660b601"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "source": "445971a79936dd809fa095daf0c28f52f951531e",
     "state": "review",
     "version": "2.2.0:0"
+  },
+  "umap": {
+    "architectures": {
+      "aarch64": "90f8f5533a2740da414ceafcf29d74f61df63ca916bc8e339760b966d105d657",
+      "x86_64": "cafe06eff546f34dae694b92c22e649051749f908e32c4471040469ed3bd6023"
+    },
+    "checked": "2026-12-23",
+    "cves": [
+      "CVE-2026-144304"
+    ],
+    "source": "4aca81a253b7600119217535686f6f643c6acbb4",
+    "state": "affected",
+    "version": "3.8.1:0"
   }
 }

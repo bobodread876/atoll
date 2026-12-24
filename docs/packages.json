@@ -394,7 +394,11 @@
       "id": "torlink",
       "name": "Torlink",
       "description": "Manage public torrents and storage from your browser",
-      "version": "1.13.0:0",
+      "version": "1.13.0:1",
+      "signedBuilds": {
+        "aarch64": "3af9c505e3637c358e7e531717116f5dd912ba11d822ee841ee6c7085026b4bc",
+        "x86_64": "e80a2a8a63408e2ff505a08716b1647112259157086b74c84b97febdb47adc98"
+      },
       "categories": [
         "files-and-productivity"
       ],
@@ -403,11 +407,7 @@
       "source": "https://github.com/bobodread876/torlink-startos",
       "platforms": [
         "start9"
-      ],
-      "signedBuilds": {
-        "aarch64": "9922d0a510a18e07e9c036bcd0b66168dc3187699dc1b6e8768676077ba73b1a",
-        "x86_64": "fee742a1b15ee22cbfdd1a61ad5ad29561d2ccbec8018fbad8db6e97b4c08ca5"
-      }
+      ]
     },
     {
       "id": "umap",

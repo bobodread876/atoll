@@ -228,6 +228,22 @@
     "state": "review",
     "version": "2.2.0:0"
   },
+  "torlink": {
+    "architectures": {
+      "aarch64": "9922d0a510a18e07e9c036bcd0b66168dc3187699dc1b6e8768676077ba73b1a",
+      "x86_64": "fee742a1b15ee22cbfdd1a61ad5ad29561d2ccbec8018fbad8db6e97b4c08ca5"
+    },
+    "checked": "2026-12-24",
+    "scans": {
+      "aarch64": "7f8ca4ddef84a82105c7c2901ae80832c5e93d8739510d3f962286b018881c36",
+      "browser": "524fe493d4033f39641138addb9aaf579d22a19ab8fc122536b2b65941986df2",
+      "wrapper": "8de132bf18c572a61e62a0805af55afc5f969c27cbb03dcfc6f968e3e07566bc",
+      "x86_64": "238c9a0fdf0a408a88f478012773a4b05c36fae127f28a15a390726be269b57c"
+    },
+    "source": "c03503643b7df9f5409750dace8299fc8e6c50d9",
+    "state": "clear",
+    "version": "1.13.0:0"
+  },
   "umap": {
     "architectures": {
       "aarch64": "90f8f5533a2740da414ceafcf29d74f61df63ca916bc8e339760b966d105d657",

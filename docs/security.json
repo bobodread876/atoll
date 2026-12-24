@@ -50,13 +50,19 @@
   },
   "ezbookkeeping": {
     "architectures": {
-      "aarch64": "36368c576d4d6486fc5813b27da372ead77281756ca19f02364052aa9fe66699",
-      "x86_64": "96d8ac912e9b18552b1103388f4b3d17139a682ba6997052ce1b596f25e4aaeb"
+      "aarch64": "b70f9c466ca2a97ada927b4a38f035a5e96454225e9f78ff0b37e5dd9af59c88",
+      "x86_64": "61cb0d49c823f6e818e4220e47ecce1527cce1396b6fd4a71e19f442e613bc05"
     },
-    "checked": "2026-12-23",
-    "source": "fa5a1fb821ddd017d9fe1507b615c56fa13afed1",
-    "state": "review",
-    "version": "2.2.0:0"
+    "checked": "2026-12-24",
+    "scans": {
+      "aarch64": "a9dc10edd046da630dc2738277083212d21f6af2b55e1bdd1ea03c1ebf294b43",
+      "x86_64": "80cb2ae87e3bfa1ba58dd944f030a5a4a58e1a8bfe97376107574f0cfda895b2",
+      "browser": "8b6562a71806ea3eb06c50c13ea0ce0e2a4ceb3c05a65f7a848367db9e946a8a",
+      "wrapper": "236000bae4d40cbf138445fb2f3c00182397c6750ead547913def713a01fc720"
+    },
+    "source": "9c80abcfc40d990fdaf23fa60f3385cfaa65e705",
+    "state": "clear",
+    "version": "2.2.0:1"
   },
   "farmos": {
     "architectures": {

@@ -98,10 +98,10 @@
       "id": "ezbookkeeping",
       "name": "ezBookkeeping",
       "description": "Track spending, balances and receipts on your server",
-      "version": "2.2.0:0",
+      "version": "2.2.0:1",
       "signedBuilds": {
-        "aarch64": "36368c576d4d6486fc5813b27da372ead77281756ca19f02364052aa9fe66699",
-        "x86_64": "96d8ac912e9b18552b1103388f4b3d17139a682ba6997052ce1b596f25e4aaeb"
+        "aarch64": "b70f9c466ca2a97ada927b4a38f035a5e96454225e9f78ff0b37e5dd9af59c88",
+        "x86_64": "61cb0d49c823f6e818e4220e47ecce1527cce1396b6fd4a71e19f442e613bc05"
       },
       "categories": [
         "files-and-productivity"

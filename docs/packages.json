@@ -391,6 +391,25 @@
       }
     },
     {
+      "id": "torlink",
+      "name": "Torlink",
+      "description": "Manage public torrents and storage from your browser",
+      "version": "1.13.0:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/qhrmh4vkngwbph3f2tw5cu6fheyr63juksw5jmiwnbu6cuo4vf4q.svg",
+      "site": "https://github.com/baairon/torlink",
+      "source": "https://github.com/bobodread876/torlink-startos",
+      "platforms": [
+        "start9"
+      ],
+      "signedBuilds": {
+        "aarch64": "9922d0a510a18e07e9c036bcd0b66168dc3187699dc1b6e8768676077ba73b1a",
+        "x86_64": "fee742a1b15ee22cbfdd1a61ad5ad29561d2ccbec8018fbad8db6e97b4c08ca5"
+      }
+    },
+    {
       "id": "umap",
       "name": "uMap",
       "description": "Create and share custom OpenStreetMap maps",

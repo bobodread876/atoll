@@ -111,6 +111,7 @@ bulk_repos=(
   bobodread876/ezbookkeeping-startos
   bobodread876/gokapi-startos
   bobodread876/expenseowl-startos
+  bobodread876/torlink-startos
   bobodread876/frigate-nvr-startos
 )
 if [ "$#" -gt 0 ]; then

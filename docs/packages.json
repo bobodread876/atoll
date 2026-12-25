@@ -271,7 +271,11 @@
       "id": "manyfold",
       "name": "Manyfold",
       "description": "A private library for 3D printing",
-      "version": "0.155.0:0",
+      "version": "0.155.0:1",
+      "signedBuilds": {
+        "aarch64": "6316de58cfb9fabff99d6b6cadf9d268243aa9284f9f3ecf48f0c3ff9ac584c7",
+        "x86_64": "062f629f193569c7b606d53b2a4d1446c14f7ea4bd13053acd0ef797d51afd8c"
+      },
       "categories": [
         "files-and-productivity"
       ],
@@ -280,11 +284,7 @@
       "source": "https://github.com/bobodread876/manyfold-startos",
       "platforms": [
         "start9"
-      ],
-      "signedBuilds": {
-        "aarch64": "e268175629a1db64c601994062287f01a4d9af155237c22cd96919187a4e5feb",
-        "x86_64": "05d64bccef5c927c61381ccc1ad191470900747a974aea9e1fe313f0054e7516"
-      }
+      ]
     },
     {
       "id": "nutcracker",

@@ -165,16 +165,19 @@
   },
   "manyfold": {
     "architectures": {
-      "aarch64": "e268175629a1db64c601994062287f01a4d9af155237c22cd96919187a4e5feb",
-      "x86_64": "05d64bccef5c927c61381ccc1ad191470900747a974aea9e1fe313f0054e7516"
+      "aarch64": "6316de58cfb9fabff99d6b6cadf9d268243aa9284f9f3ecf48f0c3ff9ac584c7",
+      "x86_64": "062f629f193569c7b606d53b2a4d1446c14f7ea4bd13053acd0ef797d51afd8c"
     },
-    "checked": "2026-12-23",
-    "cves": [
-      "CVE-2026-140016"
-    ],
-    "source": "fb099f7f58dbc5863e69ca51df192f0204dc0668",
-    "state": "affected",
-    "version": "0.155.0:0"
+    "checked": "2026-12-25",
+    "scans": {
+      "aarch64": "a1d5a09ad1b77efad794924994d7ae403a096718eefdf93f496ae9617fe14de7",
+      "x86_64": "aebfd95431f7ae7caa4966287dcfcd4e108c093b8050d12cf3fb7b49d57b2fda",
+      "browser": "a23a6df697edec023af4323b719722023e5dd41dc1d3732ad0b1cd1a8901d08a",
+      "wrapper": "98341edad0a22de0f6b48883bcb9ca62f11131ec49974131ddecc0a871141e6b"
+    },
+    "source": "8130b9712a3b4cd1a49e9c52909b5a73fcedc386",
+    "state": "clear",
+    "version": "0.155.0:1"
   },
   "nutcracker": {
     "architectures": {

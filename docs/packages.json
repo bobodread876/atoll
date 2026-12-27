@@ -8,6 +8,25 @@
   },
   "packages": [
     {
+      "id": "alexandrie",
+      "name": "Alexandrie",
+      "description": "A private notebook for Markdown and attachments",
+      "version": "8.14.4:0",
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/bgdl5kjoa4wpwflizjetprdgng63ker2memwdexdcetuicp7j2ea.png",
+      "site": "https://alexandrie-hub.fr/",
+      "source": "https://github.com/bobodread876/alexandrie-startos",
+      "platforms": [
+        "start9"
+      ],
+      "signedBuilds": {
+        "aarch64": "1040179d2bd23d13a3d48aba91c8c2a01b0769ccd87f63aeac53e006c22c57a0",
+        "x86_64": "e1486c43c47cf8f394e387b48e4cf5fc574e4942fef49436fee296d43416e2b0"
+      }
+    },
+    {
       "id": "atoll-recovery",
       "name": "Atoll Recovery",
       "description": "Verified independent copies of encrypted Cashu ops backups",

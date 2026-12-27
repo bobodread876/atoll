@@ -1,4 +1,20 @@
 {
+  "alexandrie": {
+    "architectures": {
+      "aarch64": "1040179d2bd23d13a3d48aba91c8c2a01b0769ccd87f63aeac53e006c22c57a0",
+      "x86_64": "e1486c43c47cf8f394e387b48e4cf5fc574e4942fef49436fee296d43416e2b0"
+    },
+    "checked": "2026-12-27",
+    "scans": {
+      "aarch64": "32c8df5c25b87ac1fdddceb18e5222b47143a7a6c3eee52819c9079f9ac8964c",
+      "browser": "29783e99396e9acdcd438bf8a16232fe25d29b7030f61bceb1fa5604078186ab",
+      "wrapper": "94cfbd04734d79bab5b01212063b3a0671a5d5bfaa060accf034a62ee75f476a",
+      "x86_64": "a062ac3b6f5c36c44cd5effec1f87c57e7c7c56ebcb7bd52d34d6c08a1aad679"
+    },
+    "source": "c9f965d797f5eee5356cf31b6524f8ba2e3df2ef",
+    "state": "clear",
+    "version": "8.14.4:0"
+  },
   "atoll-recovery": {
     "architectures": {
       "aarch64": "861fb756cbeb717bffb9bce20b4f7c85ab8051b158bb2f192c3a8a765ee2ce47",

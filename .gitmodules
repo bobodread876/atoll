@@ -91,3 +91,6 @@
 [submodule "packages/gatus-startos"]
 	path = packages/gatus-startos
 	url = https://github.com/bobodread876/gatus-startos.git
+[submodule "packages/alexandrie-startos"]
+	path = packages/alexandrie-startos
+	url = https://github.com/bobodread876/alexandrie-startos.git

@@ -487,7 +487,11 @@
       "id": "wakapi",
       "name": "Wakapi",
       "description": "Private coding activity by project and language",
-      "version": "2.20.0:0",
+      "version": "2.20.1:0",
+      "signedBuilds": {
+        "aarch64": "9562ad459a5b9242858737587f2b21ec9da55b23783aabade503981c69aaf143",
+        "x86_64": "78d3a93a7102c76d9c63af460b8ce36a56f5e92ca4a6dd9145cacb053d588d21"
+      },
       "categories": [
         "files-and-productivity"
       ],
@@ -496,11 +500,7 @@
       "source": "https://github.com/bobodread876/wakapi-startos",
       "platforms": [
         "start9"
-      ],
-      "signedBuilds": {
-        "aarch64": "301b50f36a2fc3f0f406d2db3178e59bbc6477796149c171e7e736fec2d92ef5",
-        "x86_64": "48d21acf6b9b74ee647da7d88947d55a07f202eb2b24d1417162be43e42dc227"
-      }
+      ]
     }
   ]
 }

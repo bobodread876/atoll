@@ -313,5 +313,21 @@
     "source": "4aca81a253b7600119217535686f6f643c6acbb4",
     "state": "affected",
     "version": "3.8.1:0"
+  },
+  "wakapi": {
+    "architectures": {
+      "aarch64": "9562ad459a5b9242858737587f2b21ec9da55b23783aabade503981c69aaf143",
+      "x86_64": "78d3a93a7102c76d9c63af460b8ce36a56f5e92ca4a6dd9145cacb053d588d21"
+    },
+    "checked": "2026-12-28",
+    "scans": {
+      "aarch64": "d390812f75a7b4090a65161ec531ba08a701b3251dc520d6f413f40b85b6ed71",
+      "x86_64": "ca0a61ccd10f508b74d68d4122bdfa18a50148bf9136fe69c964492f19c8f62b",
+      "browser": "319dc8ff1f58f59f56b80cfbac16c152aa5f03bc3bced0150e2068280cd96d25",
+      "wrapper": "537c292eb329a473652ba40fed696304cf6687fa1c4f96ca3da3ed731d6c5a64"
+    },
+    "source": "5bdbf783fd16fd03e384ca951a8b661ec6682dde",
+    "state": "clear",
+    "version": "2.20.1:0"
   }
 }

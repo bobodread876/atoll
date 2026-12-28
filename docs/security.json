@@ -197,19 +197,19 @@
   },
   "manyfold": {
     "architectures": {
-      "aarch64": "d87ddae2989ce274ebe6b6841d43353d0005608b079ff0cd484387f2b16433a6",
-      "x86_64": "1b96ca5aca28a43e2111c6b037f522fff0601599b80d760632d011330af418c7"
+      "aarch64": "cc8ae870d8a207d4ed206de16d2aac6a380c4ceaf57ca64ff8c08c61d9c6da6b",
+      "x86_64": "5f2913544aa0ffd1afbba51667b1b1a81d5816aa315a21cfd500770841c38b5c"
     },
-    "checked": "2026-12-26",
+    "checked": "2026-12-28",
     "scans": {
-      "aarch64": "7d3ec4889e5e2080fbb44e57df5eec329e328ddb739c788b616f4568b643e553",
-      "x86_64": "3f9be3b16130308eeacb82a01c258fae6a5f31cec8df269eadc286ab9ea662c4",
-      "browser": "c25b9195045333761e0623951913ebed3f47bdb8915d39f912b4e5ef346c5da1",
-      "wrapper": "fc833cdd61eeef0a1bd319864f389a890de796ffc4c26ae1ba20c6e33c807999"
+      "aarch64": "e8ac08cf02323b7555760a271b141a6c075968f82138cbe460f599007688df4e",
+      "x86_64": "2cc927ba5c8bef0b91b37e09eb3fb90ac5c2b7fc2de5f324a93670fd3fc8a456",
+      "browser": "4c31348c47f44404ad11497ca8b1f6eb4ef6954695c3ce2f2367c82e44505848",
+      "wrapper": "19677cb0b6dace10e73951b011f7c6e7976ba46fafe68a4db253137da537659f"
     },
-    "source": "b998fe3010f831fe134fd8b4d5ad40c2b8c4dd2c",
+    "source": "b454c40464abaa36a715c8f938890cd8582a29a1",
     "state": "clear",
-    "version": "0.155.0:2"
+    "version": "0.156.0:0"
   },
   "nutcracker": {
     "architectures": {

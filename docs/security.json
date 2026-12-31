@@ -69,15 +69,9 @@
       "aarch64": "b82dca527911f1b6b124ab260908155f52eb38d2e1178a4d4440e0cb9f296eb3",
       "x86_64": "9f566b3100fd7a9c779234facc49d4596daeddf301164e828fdabda867b14144"
     },
-    "checked": "2026-12-30",
-    "scans": {
-      "aarch64": "b595369de067b5fdde7d54fe6455a21cb4272c824f3e38f806d11ae44fef50bb",
-      "x86_64": "4d8cc75e7f2f19a7e287b454be55f29fc15589ad59d8727f52c9ce136db7276b",
-      "browser": "84c0ad6af1b6f99f3ca57594c44fcc533243cde8e8207425f169195838a0f6f8",
-      "wrapper": "57e469eb979dc1b19ff9c48a936e7d6aeb6192f4f17d5bc1d8302f09a262ddd8"
-    },
+    "checked": "2026-12-31",
     "source": "358023becbea2d92a1fcffd81a9e0998cce60395",
-    "state": "clear",
+    "state": "review",
     "version": "2.2.0:2"
   },
   "farmos": {

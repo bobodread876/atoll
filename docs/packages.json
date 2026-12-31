@@ -501,6 +501,25 @@
       "platforms": [
         "start9"
       ]
+    },
+    {
+      "id": "yal",
+      "name": "YAL",
+      "description": "Organize and search your favorite links",
+      "version": "3.0.0:0",
+      "signedBuilds": {
+        "aarch64": "69df071494e2b8872d9fc0352c4d14545b494ee2efc5bcc913483050469b76c2",
+        "x86_64": "87b26ede46bac5d87aa492191e73f55fa611e34c9357addcba4a1e3a60af7fac"
+      },
+      "categories": [
+        "files-and-productivity"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/x33skye67rzceazlohhndyo4x7yrcfjl3axdinj7hzabkvgdvtya.png",
+      "site": "https://github.com/timo-reymann/yal",
+      "source": "https://github.com/bobodread876/yal-startos",
+      "platforms": [
+        "start9"
+      ]
     }
   ]
 }

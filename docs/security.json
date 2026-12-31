@@ -340,5 +340,21 @@
       "CVE-2026-65914",
       "CVE-2026-66010"
     ]
+  },
+  "yal": {
+    "architectures": {
+      "aarch64": "69df071494e2b8872d9fc0352c4d14545b494ee2efc5bcc913483050469b76c2",
+      "x86_64": "87b26ede46bac5d87aa492191e73f55fa611e34c9357addcba4a1e3a60af7fac"
+    },
+    "checked": "2026-12-31",
+    "scans": {
+      "aarch64": "f0e70b7a0e1b3f74af79e2b8cf83e3e402b8b744a8398aa4d5edd10e3938db08",
+      "browser": "b35d2bee0a870f98d9c2495ae4dfef68b3b8de87e4a882e5867fa7d8d1ab0af8",
+      "wrapper": "7ffda1c9061c5244ee7c114a6ebcfb8c0d44c2fd8f8de21fb1767478e1d7bdee",
+      "x86_64": "62dd02473775a6bcbfcc8ae936806ed3d34d0906ba7b37b4d08f1b3a01656486"
+    },
+    "source": "22ad4f9309e6b0113b035ff3a23c93afafb76af7",
+    "state": "clear",
+    "version": "3.0.0:0"
   }
 }

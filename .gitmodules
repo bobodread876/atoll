@@ -97,3 +97,6 @@
 [submodule "packages/yal-startos"]
 	path = packages/yal-startos
 	url = https://github.com/bobodread876/yal-startos.git
+[submodule "packages/overlook-startos"]
+	path = packages/overlook-startos
+	url = https://github.com/bobodread876/overlook-startos.git

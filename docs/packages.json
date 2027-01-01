@@ -520,6 +520,25 @@
       "platforms": [
         "start9"
       ]
+    },
+    {
+      "id": "overlook",
+      "name": "Overlook",
+      "description": "Combine checks from two private Gatus servers",
+      "version": "0.9.0:0",
+      "signedBuilds": {
+        "aarch64": "cdc06282fb585665767f404601257c3e5f1a20b65b8c0c5388687cb6070f585b",
+        "x86_64": "9263fe49181ad9a185ec9da086bb63ce64e90eded781a97ad4754de97cc56e3e"
+      },
+      "categories": [
+        "networking"
+      ],
+      "icon": "https://start9.bobodread.com/icons/blake3/7przlzmcthj4dqwsjtl7czud4pdk3jcsnkdeataospnjkan6pqpq.svg",
+      "site": "https://github.com/bnlqn/overlook",
+      "source": "https://github.com/bobodread876/overlook-startos",
+      "platforms": [
+        "start9"
+      ]
     }
   ]
 }
